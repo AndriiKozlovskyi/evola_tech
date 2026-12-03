@@ -1,7 +1,6 @@
 {
   "navigation": {
     "home": "Home",
-    "portfolio": "Portfolio",
     "services": "Services",
     "workflow": "How We Work",
     "about": "About",
@@ -18,7 +17,6 @@
     "headline": "High-Performance Web Applications for Your",
     "headlineHighlight": "Business.",
     "description": "We build scalable web solutions and seamless API integrations designed to streamline your operations. Your vision, expertly engineered.",
-    "cta1": "Our Work",
     "cta2": "Services",
     "badge": "Available for new projects",
     "badgeNote": "Reply within 24h",
@@ -32,30 +30,6 @@
       { "value": "<24h", "label": "Reply to new enquiries" },
       { "value": "GDPR", "label": "Compliant delivery" }
     ]
-  },
-  "portfolio": {
-    "title": "Our Projects",
-    "projects": [
-      {
-        "id": 1,
-        "category": "Rental Service",
-        "title": "Evola E-Bikes",
-        "description": "Electric bike and battery rental service in Wroclaw with full suspension and hardtail options, weekly service, and clear rental terms."
-      },
-      {
-        "id": 2,
-        "category": "Healthcare",
-        "title": "Freedom Astana",
-        "description": "Comprehensive addiction treatment center in Astana offering detoxification, rehabilitation, psychotherapy, and long-term recovery support."
-      },
-      {
-        "id": 3,
-        "category": "Elderly Care",
-        "title": "Dobroe Serdce",
-        "description": "Private comfortable pension for elderly people in Astana providing 24/7 qualified care, medical supervision, and individual attention."
-      }
-    ],
-    "visitWebsite": "Visit Website"
   },
   "services": {
     "title": "What we do",

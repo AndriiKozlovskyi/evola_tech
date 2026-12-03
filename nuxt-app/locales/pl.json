@@ -1,7 +1,6 @@
 {
   "navigation": {
     "home": "Strona główna",
-    "portfolio": "Portfolio",
     "services": "Usługi",
     "workflow": "Jak pracujemy",
     "about": "O nas",
@@ -18,7 +17,6 @@
     "headline": "Nowoczesne strony internetowe dla Twojego",
     "headlineHighlight": "Biznesu.",
     "description": "Tworzymy skalowalne strony internetowe i landing page dla firm w Polsce i Europie. Twoja wizja, profesjonalnie zrealizowana.",
-    "cta1": "Nasze realizacje",
     "cta2": "Usługi",
     "badge": "Przyjmujemy nowe projekty",
     "badgeNote": "Odpowiedź w 24h",
@@ -32,30 +30,6 @@
       { "value": "<24h", "label": "Odpowiedź na zapytanie" },
       { "value": "RODO", "label": "Zgodna realizacja" }
     ]
-  },
-  "portfolio": {
-    "title": "Nasze realizacje",
-    "projects": [
-      {
-        "id": 1,
-        "category": "Serwis wynajmu",
-        "title": "Evola E-Bikes",
-        "description": "Serwis wynajmu rowerów elektrycznych i akumulatorów we Wrocławiu – opcje full-suspension i hardtail, cotygodniowy serwis i przejrzyste warunki wynajmu."
-      },
-      {
-        "id": 2,
-        "category": "Ochrona zdrowia",
-        "title": "Freedom Astana",
-        "description": "Kompleksowe centrum leczenia uzależnień w Astanie – detoksykacja, rehabilitacja, psychoterapia i długoterminowe wsparcie zdrowienia."
-      },
-      {
-        "id": 3,
-        "category": "Opieka nad seniorami",
-        "title": "Dobroe Serdce",
-        "description": "Prywatny komfortowy pensjonat dla seniorów w Astanie – całodobowa wykwalifikowana opieka, nadzór medyczny i indywidualne podejście."
-      }
-    ],
-    "visitWebsite": "Odwiedź stronę"
   },
   "services": {
     "title": "Co robimy",

@@ -14,9 +14,6 @@
         <NuxtLinkLocale to="/#home" class="text-on-surface-variant hover:text-primary transition-colors">
           {{ $t('navigation.home') }}
         </NuxtLinkLocale>
-        <NuxtLinkLocale to="/#portfolio" class="text-on-surface-variant hover:text-primary transition-colors">
-          {{ $t('navigation.portfolio') }}
-        </NuxtLinkLocale>
 
         <!-- Services dropdown (groups: All services, Mobile Apps, AI Search) -->
         <div
@@ -211,9 +208,6 @@
           <div class="flex flex-col px-6 py-6 gap-3 max-w-7xl mx-auto">
             <NuxtLinkLocale to="/#home" @click="mobileMenuOpen = false" class="text-on-surface-variant hover:text-primary transition-colors font-medium py-2">
               {{ $t('navigation.home') }}
-            </NuxtLinkLocale>
-            <NuxtLinkLocale to="/#portfolio" @click="mobileMenuOpen = false" class="text-on-surface-variant hover:text-primary transition-colors font-medium py-2">
-              {{ $t('navigation.portfolio') }}
             </NuxtLinkLocale>
             <NuxtLinkLocale to="/#services" @click="mobileMenuOpen = false" class="text-on-surface-variant hover:text-primary transition-colors font-medium py-2">
               {{ $t('navigation.services') }}

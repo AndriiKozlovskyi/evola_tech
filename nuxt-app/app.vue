@@ -40,9 +40,25 @@
 </template>
 
 <script setup lang="ts">
-const { locale } = useI18n()
-useHead({
-  htmlAttrs: { lang: () => locale.value },
+const { locale, locales } = useI18n()
+const switchLocalePath = useSwitchLocalePath()
+
+useHead(() => {
+  const alternates = locales.value.flatMap(({ code }) => {
+    const path = switchLocalePath(code).split(/[?#]/, 1)[0]
+    return path ? [{ rel: 'alternate', hreflang: code, href: `https://evola-tec.com${path.replace(/\/$/, '')}/` }] : []
+  })
+  const canonical = alternates.find(link => link.hreflang === locale.value)
+  const english = alternates.find(link => link.hreflang === 'en')
+
+  return {
+    htmlAttrs: { lang: locale.value },
+    link: [
+      ...(canonical ? [{ rel: 'canonical', href: canonical.href }] : []),
+      ...alternates,
+      ...(english ? [{ ...english, hreflang: 'x-default' }] : []),
+    ],
+  }
 })
 
 const { isLoading, hide } = useLoading()
@@ -75,6 +91,7 @@ router.afterEach(() => {
   display: flex;
   align-items: center;
   justify-content: center;
+  animation: loading-splash-timeout 5s step-end forwards;
   background:
     radial-gradient(60% 50% at 50% 35%, rgba(0, 163, 255, 0.08), transparent 70%),
     linear-gradient(180deg, #f7faff 0%, #eaf2fc 100%);
@@ -142,6 +159,13 @@ router.afterEach(() => {
   }
   100% {
     transform: translateX(110%);
+  }
+}
+
+/* Keep the SSR content accessible if client hydration never starts. */
+@keyframes loading-splash-timeout {
+  to {
+    visibility: hidden;
   }
 }
 

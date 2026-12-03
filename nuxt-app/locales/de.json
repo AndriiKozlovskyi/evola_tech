@@ -1,7 +1,6 @@
 {
   "navigation": {
     "home": "Startseite",
-    "portfolio": "Portfolio",
     "services": "Services",
     "workflow": "Ablauf",
     "about": "Über uns",
@@ -18,7 +17,6 @@
     "headline": "Hochleistungs-Webanwendungen für Ihr",
     "headlineHighlight": "Unternehmen.",
     "description": "Wir entwickeln skalierbare Weblösungen und nahtlose API-Integrationen, die Ihre Abläufe optimieren. Ihre Vision, professionell umgesetzt.",
-    "cta1": "Unsere Arbeiten",
     "cta2": "Services",
     "badge": "Verfügbar für neue Projekte",
     "badgeNote": "Antwort innerhalb von 24 h",
@@ -32,30 +30,6 @@
       { "value": "<24h", "label": "Antwort auf Anfragen" },
       { "value": "DSGVO", "label": "Konforme Lieferung" }
     ]
-  },
-  "portfolio": {
-    "title": "Unsere Projekte",
-    "projects": [
-      {
-        "id": 1,
-        "category": "Mietservice",
-        "title": "Evola E-Bikes",
-        "description": "Elektrofahrrad- und Batterievermietung in Breslau mit Fully- und Hardtail-Optionen, wöchentlichem Service und klaren Mietbedingungen."
-      },
-      {
-        "id": 2,
-        "category": "Gesundheitswesen",
-        "title": "Freedom Astana",
-        "description": "Umfassendes Suchtbehandlungszentrum in Astana mit Entgiftung, Rehabilitation, Psychotherapie und langfristiger Genesungsbetreuung."
-      },
-      {
-        "id": 3,
-        "category": "Seniorenpflege",
-        "title": "Dobroe Serdce",
-        "description": "Privates komfortables Pflegeheim für ältere Menschen in Astana mit 24/7 qualifizierter Betreuung, ärztlicher Aufsicht und individueller Aufmerksamkeit."
-      }
-    ],
-    "visitWebsite": "Website besuchen"
   },
   "services": {
     "title": "Was wir machen",

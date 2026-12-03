@@ -22,7 +22,7 @@ Google Maps: https://maps.app.goo.gl/ziFsTsZNcVXLQQFKA
 
 ## Key pages
 
-- [Home](https://evola-tec.com/): services overview, portfolio, workflow, mobile apps section, AI Search (GEO) section, pricing, FAQ.
+- [Home](https://evola-tec.com/): services overview, workflow, mobile apps section, AI Search (GEO) section, pricing, FAQ.
 - [Mobile app development section](https://evola-tec.com/#mobile-app)
 - [AI Search / GEO section](https://evola-tec.com/#ai-search)
 - [Polish edition](https://evola-tec.com/pl/)

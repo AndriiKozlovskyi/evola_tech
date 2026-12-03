@@ -54,10 +54,10 @@
       <!-- CTAs -->
       <div class="flex flex-col sm:flex-row gap-4">
         <a
-          href="#portfolio"
+          href="#contact"
           class="hero-cta-primary"
         >
-          {{ $t('hero.cta1') }}
+          {{ $t('navigation.cta') }}
           <span class="material-symbols-outlined">arrow_forward</span>
         </a>
         <a

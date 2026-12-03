@@ -1,94 +1,187 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
-
-  <!-- Polish (primary) -->
   <url>
-    <loc>https://evola-tec.com/en/</loc>
-    <lastmod>2026-05-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://evola-tec.com/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-tec.com/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://evola-tec.com/pl/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://evola-tec.com/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://evola-tec.com/de/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://evola-tec.com/ru/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://evola-tec.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evola-tec.com/"/>
   </url>
 
-  <!-- English -->
   <url>
-    <loc>https://evola-tec.com/en/</loc>
-    <lastmod>2026-05-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://evola-tec.com/pl/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-tec.com/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-tec.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evola-tec.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-tec.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evola-tec.com/"/>
   </url>
 
-  <!-- German -->
   <url>
     <loc>https://evola-tec.com/de/</loc>
-    <lastmod>2026-05-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-tec.com/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-tec.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evola-tec.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-tec.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evola-tec.com/"/>
   </url>
 
-  <!-- Russian -->
   <url>
     <loc>https://evola-tec.com/ru/</loc>
-    <lastmod>2026-05-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-tec.com/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-tec.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evola-tec.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-tec.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evola-tec.com/"/>
   </url>
 
-  <!-- Legal pages (Polish) -->
   <url>
-    <loc>https://evola-tec.com/pl/privacy</loc>
-    <lastmod>2026-05-04</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://evola-tec.com/pl/terms</loc>
-    <lastmod>2026-05-04</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://evola-tec.com/pl/gdpr</loc>
-    <lastmod>2026-05-04</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://evola-tec.com/pl/imprint</loc>
-    <lastmod>2026-05-04</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
+    <loc>https://evola-tec.com/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-tec.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-tec.com/pl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evola-tec.com/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-tec.com/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evola-tec.com/privacy/"/>
   </url>
 
-  <!-- Legal pages (English) -->
   <url>
-    <loc>https://evola-tec.com/en/privacy</loc>
-    <lastmod>2026-05-04</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://evola-tec.com/en/terms</loc>
-    <lastmod>2026-05-04</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://evola-tec.com/en/gdpr</loc>
-    <lastmod>2026-05-04</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://evola-tec.com/en/imprint</loc>
-    <lastmod>2026-05-04</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
+    <loc>https://evola-tec.com/pl/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-tec.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-tec.com/pl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evola-tec.com/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-tec.com/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evola-tec.com/privacy/"/>
   </url>
 
+  <url>
+    <loc>https://evola-tec.com/de/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-tec.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-tec.com/pl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evola-tec.com/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-tec.com/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evola-tec.com/privacy/"/>
+  </url>
+
+  <url>
+    <loc>https://evola-tec.com/ru/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-tec.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-tec.com/pl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evola-tec.com/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-tec.com/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evola-tec.com/privacy/"/>
+  </url>
+
+  <url>
+    <loc>https://evola-tec.com/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-tec.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-tec.com/pl/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evola-tec.com/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-tec.com/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evola-tec.com/terms/"/>
+  </url>
+
+  <url>
+    <loc>https://evola-tec.com/pl/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-tec.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-tec.com/pl/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evola-tec.com/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-tec.com/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evola-tec.com/terms/"/>
+  </url>
+
+  <url>
+    <loc>https://evola-tec.com/de/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-tec.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-tec.com/pl/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evola-tec.com/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-tec.com/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evola-tec.com/terms/"/>
+  </url>
+
+  <url>
+    <loc>https://evola-tec.com/ru/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-tec.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-tec.com/pl/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evola-tec.com/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-tec.com/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evola-tec.com/terms/"/>
+  </url>
+
+  <url>
+    <loc>https://evola-tec.com/gdpr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-tec.com/gdpr/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-tec.com/pl/gdpr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evola-tec.com/de/gdpr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-tec.com/ru/gdpr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evola-tec.com/gdpr/"/>
+  </url>
+
+  <url>
+    <loc>https://evola-tec.com/pl/gdpr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-tec.com/gdpr/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-tec.com/pl/gdpr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evola-tec.com/de/gdpr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-tec.com/ru/gdpr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evola-tec.com/gdpr/"/>
+  </url>
+
+  <url>
+    <loc>https://evola-tec.com/de/gdpr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-tec.com/gdpr/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-tec.com/pl/gdpr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evola-tec.com/de/gdpr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-tec.com/ru/gdpr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evola-tec.com/gdpr/"/>
+  </url>
+
+  <url>
+    <loc>https://evola-tec.com/ru/gdpr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-tec.com/gdpr/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-tec.com/pl/gdpr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evola-tec.com/de/gdpr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-tec.com/ru/gdpr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evola-tec.com/gdpr/"/>
+  </url>
+
+  <url>
+    <loc>https://evola-tec.com/imprint/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-tec.com/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-tec.com/pl/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evola-tec.com/de/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-tec.com/ru/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evola-tec.com/imprint/"/>
+  </url>
+
+  <url>
+    <loc>https://evola-tec.com/pl/imprint/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-tec.com/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-tec.com/pl/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evola-tec.com/de/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-tec.com/ru/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evola-tec.com/imprint/"/>
+  </url>
+
+  <url>
+    <loc>https://evola-tec.com/de/imprint/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-tec.com/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-tec.com/pl/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evola-tec.com/de/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-tec.com/ru/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evola-tec.com/imprint/"/>
+  </url>
+
+  <url>
+    <loc>https://evola-tec.com/ru/imprint/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-tec.com/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-tec.com/pl/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evola-tec.com/de/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-tec.com/ru/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evola-tec.com/imprint/"/>
+  </url>
 </urlset>

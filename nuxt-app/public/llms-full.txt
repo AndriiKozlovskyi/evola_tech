@@ -150,12 +150,6 @@ A: ChatGPT search, Perplexity, Google AI Overviews and Gemini, Claude, and Bing 
 **Q: Can you make my existing site GEO-ready?**
 A: Yes. We run a GEO audit on the live site, add structured data, restructure key passages into citation-ready form, ship an llms.txt, and report back on which AI engines start citing the brand.
 
-## Portfolio (selected projects)
-
-- **Evola E-Bikes** (Wrocław, Poland) — Electric bike and battery rental service with full-suspension and hardtail options, weekly service, transparent rental terms.
-- **Freedom Astana** (Astana, Kazakhstan) — Comprehensive addiction treatment center website covering detoxification, rehabilitation, psychotherapy, and long-term recovery support.
-- **Dobroe Serdce** (Astana, Kazakhstan) — Private comfortable pension for elderly people with 24/7 qualified care, medical supervision, and individual attention.
-
 ## Differentiators (summary)
 
 - One team for design, web development, mobile development, SEO, GEO, and paid ads — no handoffs between vendors.

@@ -67,8 +67,8 @@ export default defineNuxtConfig({
       ],
 
       link: [
-        { rel: 'icon', type: 'icon/svg', sizes: '32x32', href: '/favicon.svg' },
-        { rel: 'canonical', href: 'https://evola-tec.com' },
+        { rel: 'icon', type: 'image/x-icon', sizes: '16x16 32x32 48x48', href: '/favicon.ico' },
+        { rel: 'icon', type: 'image/svg+xml', sizes: 'any', href: '/favicon.svg' },
 
         // ⚡ производительность
         { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
@@ -114,10 +114,6 @@ gtag('event', 'conversion', {
       routes: ['/', '/pl', '/de', '/ru'],
       crawlLinks: true,
     },
-  },
-
-  routeRules: {
-    '/**': { cache: { maxAge: 60 * 10 } },
   },
 
   experimental: {

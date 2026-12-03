@@ -1,7 +1,6 @@
 <template>
   <div>
     <SectionsHero />
-    <SectionsPortfolio />
     <SectionsServices />
     <SectionsWorkflow />
     <SectionsAbout />
@@ -63,7 +62,6 @@ const allFaqs = computed(() => [...mobileAppFaqs.value, ...aiSearchFaqs.value])
 
 const navItems = computed(() => [
   { name: t('navigation.home'), url: `${absoluteLocaleRoot.value}#home` },
-  { name: t('navigation.portfolio'), url: `${absoluteLocaleRoot.value}#portfolio` },
   { name: t('navigation.services'), url: `${absoluteLocaleRoot.value}#services` },
   { name: t('navigation.mobileApp'), url: `${absoluteLocaleRoot.value}#mobile-app` },
   { name: t('navigation.aiSearch'), url: `${absoluteLocaleRoot.value}#ai-search` },
@@ -237,18 +235,6 @@ useHead({
       name: 'google-site-verification',
       content: 'OjyVwoCIZV8NVzGNM5kQGwwk1GJRU3Wul9mJTOiIPx8',
     },
-  ],
-
-  link: [
-    {
-      rel: 'canonical',
-      href: () => absoluteLocaleRoot.value,
-    },
-    { rel: 'alternate', hreflang: 'en', href: 'https://evola-tec.com/' },
-    { rel: 'alternate', hreflang: 'pl', href: 'https://evola-tec.com/pl/' },
-    { rel: 'alternate', hreflang: 'de', href: 'https://evola-tec.com/de/' },
-    { rel: 'alternate', hreflang: 'ru', href: 'https://evola-tec.com/ru/' },
-    { rel: 'alternate', hreflang: 'x-default', href: 'https://evola-tec.com/' },
   ],
 
   script: [
